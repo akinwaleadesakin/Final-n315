@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "name": "Keurig Classic Single Serve",
+    "category": "Single Serve",
+    "price": 89.99,
+    "image": "images/machine-1.svg"
+  },
+  {
+    "id": "2",
+    "name": "Keurig Compact Plus",
+    "category": "Single Serve",
+    "price": 109.99,
+    "image": "images/machine-2.svg"
+  },
+  {
+    "id": "3",
+    "name": "Keurig DuoBrew",
+    "category": "Multi-Serve",
+    "price": 149.99,
+    "image": "images/machine-3.svg"
+  },
+  {
+    "id": "4",
+    "name": "Keurig Supreme",
+    "category": "Single Serve",
+    "price": 129.99,
+    "image": "images/machine-4.svg"
+  },
+  {
+    "id": "5",
+    "name": "Keurig K-Cup & Carafe",
+    "category": "Multi-Serve",
+    "price": 179.99,
+    "image": "images/machine-5.svg"
+  },
+  {
+    "id": "6",
+    "name": "Keurig Mini",
+    "category": "Compact",
+    "price": 69.99,
+    "image": "images/machine-6.svg"
+  },
+  {
+    "id": "7",
+    "name": "Keurig Iced Coffee Maker",
+    "category": "Specialty",
+    "price": 139.99,
+    "image": "images/machine-7.svg"
+  },
+  {
+    "id": "8",
+    "name": "Keurig Smart Brew",
+    "category": "Premium",
+    "price": 199.99,
+    "image": "images/machine-8.svg"
+  },
+  {
+    "id": "9",
+    "name": "Keurig Signature",
+    "category": "Premium",
+    "price": 229.99,
+    "image": "images/machine-9.svg"
+  },
+  {
+    "id": "10",
+    "name": "Keurig Studio",
+    "category": "Single Serve",
+    "price": 99.99,
+    "image": "images/machine-10.svg"
+  }
+]

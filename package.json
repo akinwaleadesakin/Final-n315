@@ -1,0 +1,16 @@
+{
+  "name": "coffee-store-n315-mvc",
+  "version": "1.0.0",
+  "description": "Keurig is a responsive coffee maker e-commerce student project. It demonstrates a single-page shopping experience built with HTML, Sass/CSS, JavaScript ES modules, MVC architecture, JSON product data, URL/hash navigation, view injection, local storage, and Firebase Authentication.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}

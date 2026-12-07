@@ -1,0 +1,291 @@
+@use "variables" as *;
+
+.hero {
+  min-height: 510px;
+  background: $stone;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  padding: 62px 9% 45px;
+}
+
+.hero-copy {
+  align-self: center;
+  max-width: 490px;
+  padding-bottom: 12px;
+}
+
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: 2.2px;
+  font-weight: 700;
+  color: $accent;
+  margin: 0 0 18px;
+}
+
+.hero h1,
+.simple-page h1,
+.auth-panel h1 {
+  font-family: $serif;
+  font-size: clamp(43px, 5.5vw, 69px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+
+.hero h1 em,
+.section-heading h2 em,
+.story-copy h2 em,
+.simple-page h1 em,
+.auth-panel h1 em {
+  color: $accent;
+  font-weight: 600;
+}
+
+.hero-description {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #5f5c55;
+  max-width: 390px;
+  margin: 0 0 28px;
+}
+
+.hero-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 8px;
+  letter-spacing: 1.8px;
+  color: #777064;
+  margin-top: 38px;
+}
+
+.hero-image-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  > img {
+    width: min(100%, 520px);
+    height: 400px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+}
+
+.hero-sticker {
+  position: absolute;
+  right: 0;
+  bottom: 30px;
+  background: $accent;
+  color: $white;
+  border-radius: 50%;
+  width: 93px;
+  height: 93px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  transform: rotate(9deg);
+
+  strong {
+    font-size: 13px;
+  }
+}
+
+.benefit-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 25px 11%;
+  border-bottom: 1px solid $stone-light;
+  gap: 20px;
+
+  > div {
+    display: grid;
+    grid-template-columns: 35px 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+
+    > span {
+      grid-row: 1 / 3;
+      font-size: 23px;
+      color: #987657;
+    }
+  }
+
+  strong {
+    font-size: 11px;
+  }
+
+  small {
+    font-size: 10px;
+    color: #858078;
+  }
+}
+
+.catalog-section {
+  padding: 82px 7% 90px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 35px;
+  gap: 35px;
+
+  h2 {
+    font-family: $serif;
+    font-size: clamp(31px, 3.6vw, 45px);
+    line-height: 1.16;
+    letter-spacing: -1px;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  > p {
+    max-width: 310px;
+    color: $muted;
+    font-size: 11px;
+    line-height: 1.8;
+    margin: 0 0 4px;
+  }
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 34px 20px;
+}
+
+.product-card {
+  min-width: 0;
+}
+
+.product-image {
+  height: 235px;
+  background: $paper-soft;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 13px;
+    transition: transform 0.35s;
+  }
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.045);
+}
+
+.product-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: $paper;
+  padding: 7px 9px;
+  font-size: 8px;
+  letter-spacing: 1px;
+  z-index: 1;
+}
+
+.product-info {
+  padding: 16px 2px 0;
+
+  h3 {
+    font-family: $serif;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 16px;
+    min-height: 40px;
+  }
+}
+
+.product-type {
+  font-size: 8px;
+  color: $accent;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin: 0 0 7px;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  > strong {
+    font-size: 12px;
+  }
+}
+
+.story-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #eee8df;
+  min-height: 390px;
+}
+
+.story-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px;
+
+  img {
+    width: 100%;
+    max-width: 480px;
+    height: 300px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+}
+
+.story-copy {
+  align-self: center;
+  padding: 55px 12% 55px 6%;
+
+  h2 {
+    font-family: $serif;
+    font-size: 43px;
+    margin-bottom: 18px;
+  }
+
+  > p:not(.eyebrow) {
+    font-size: 11px;
+    line-height: 1.9;
+    color: #69665f;
+    max-width: 410px;
+    margin-bottom: 24px;
+  }
+}
+
+.story-copy h2 em {
+  color: $accent;
+}
+
+.text-link {
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  font-weight: 700;
+
+  &:hover {
+    color: $accent;
+  }
+
+  span {
+    font-size: 16px;
+    margin-left: 12px;
+  }
+}

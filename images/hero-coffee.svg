@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 570">
+<rect width="700" height="570" fill="#e9e2d7"/><circle cx="530" cy="115" r="85" fill="#d6c5ae" opacity=".65"/>
+<path d="M0 420 Q180 350 360 420 T700 400 V570 H0Z" fill="#d3c2ad"/>
+<ellipse cx="365" cy="475" rx="190" ry="24" fill="#a99b89" opacity=".3"/>
+<path d="M220 90 Q220 65 248 65 H445 Q475 65 475 95 V390 H220Z" fill="#343735"/>
+<path d="M248 68 H445 Q460 68 460 92 V125 H248Z" fill="#b28d69"/>
+<rect x="275" y="145" width="145" height="112" rx="15" fill="#181c1b"/><rect x="294" y="163" width="107" height="62" rx="8" fill="#414a45"/><circle cx="348" cy="194" r="10" fill="#d5b48e"/>
+<path d="M250 270 H450 L465 390 H235Z" fill="#4b4d49"/><path d="M275 275 H425 L415 350 H285Z" fill="#1c201e"/>
+<path d="M292 390 H405 L435 438 H262Z" fill="#e8e0d4"/><path d="M310 393 H390 L408 428 H292Z" fill="#fffaf0"/>
+<path d="M315 438 H388" stroke="#b28d69" stroke-width="8" stroke-linecap="round"/>
+<path d="M275 65 Q270 25 310 25 H385 Q425 25 420 65" fill="none" stroke="#555752" stroke-width="12" stroke-linecap="round"/>
+<path d="M498 305 Q560 290 570 340 Q575 390 520 390 H480" fill="none" stroke="#b28d69" stroke-width="15" stroke-linecap="round"/>
+<text x="350" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="6" fill="#786b5d">KEURIG</text></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420">
+  <defs><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#393a38"/><stop offset="1" stop-color="#242322"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="12"/></filter></defs>
+  <ellipse cx="260" cy="365" rx="135" ry="19" fill="#b9afa2" opacity=".35" filter="url(#shadow)"/>
+  <path d="M145 72 Q145 48 170 48 H330 Q360 48 360 78 V300 H145Z" fill="url(#body)"/>
+  <path d="M170 54 H330 Q345 54 345 76 V110 H170Z" fill="#c8c1b5" opacity=".95"/>
+  <rect x="190" y="122" width="125" height="94" rx="13" fill="#171918"/>
+  <rect x="205" y="137" width="95" height="48" rx="7" fill="#343b38"/>
+  <circle cx="252" cy="161" r="8" fill="#c8c1b5"/>
+  <path d="M170 220 H335 L350 292 H155Z" fill="#333331"/>
+  <path d="M185 222 H320 L310 270 H195Z" fill="#171918"/>
+  <rect x="205" y="282" width="95" height="12" rx="6" fill="#c8c1b5"/>
+  <path d="M190 298 H315 L340 340 H165Z" fill="#d7d1c8"/>
+  <path d="M205 300 H300 L316 332 H190Z" fill="#f7f3ec"/>
+  <path d="M224 275 H286 L280 295 H230Z" fill="#e9e3d8"/>
+  <path d="M205 48 Q200 24 225 24 H285 Q310 24 305 48" fill="none" stroke="#5d5c58" stroke-width="9" stroke-linecap="round"/>
+  <text x="260" y="390" font-family="Arial,sans-serif" font-size="15" letter-spacing="4" text-anchor="middle" fill="#77716a">KEURIG  /  05</text>
+</svg>

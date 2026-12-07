@@ -1,0 +1,285 @@
+@use "variables" as *;
+
+// Responsive styles for various screen sizes
+@media (max-width: 1000px) {
+  .site-header {
+    padding: 0 4%;
+  }
+
+  .main-nav {
+    gap: 20px;
+  }
+
+  .hero {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-main {
+    grid-template-columns: 1.3fr 1fr 1fr;
+  }
+
+  .footer-signup {
+    grid-column: 1 / -1;
+
+    p {
+      display: inline-block;
+      margin-right: 20px;
+    }
+  }
+}
+
+
+@media (max-width: 700px) {
+  .announcement {
+    font-size: 8px;
+  }
+
+  .site-header {
+    height: 70px;
+    padding: 0 5%;
+  }
+
+  .brand {
+    font-size: 22px;
+    margin-right: auto;
+    margin-left: 15px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    order: 0;
+
+    span {
+      width: 20px;
+      height: 2px;
+      background: $ink-dark;
+    }
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: $paper;
+    padding: 20px 6%;
+    margin: 0;
+    box-shadow: 0 10px 20px #00000012;
+    flex-direction: column;
+    gap: 20px;
+
+    &.nav-open {
+      display: flex;
+    }
+  }
+
+  .header-actions {
+    gap: 12px;
+  }
+
+  .account-label,
+  .cart-label {
+    display: none;
+  }
+
+  .icon-link {
+    gap: 4px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 52px 7% 25px;
+    min-height: 0;
+  }
+
+  .hero-copy {
+    padding: 0;
+  }
+
+  .hero h1 {
+    font-size: 52px;
+  }
+
+  .hero-image-wrap {
+    min-height: 290px;
+
+    > img {
+      height: 300px;
+    }
+  }
+
+  .hero-sticker {
+    right: 4%;
+    bottom: 15px;
+    width: 76px;
+    height: 76px;
+    font-size: 8px;
+  }
+
+  .benefit-strip {
+    padding: 20px 6%;
+    gap: 10px;
+
+    > div {
+      grid-template-columns: 25px 1fr;
+
+      > span {
+        font-size: 18px;
+      }
+    }
+
+    strong {
+      font-size: 9px;
+    }
+
+    small {
+      font-size: 8px;
+    }
+  }
+
+  .catalog-section {
+    padding: 58px 5%;
+  }
+
+  .section-heading {
+    display: block;
+
+    > p {
+      margin-top: 15px;
+    }
+
+    h2 {
+      font-size: 34px;
+    }
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 12px;
+  }
+
+  .product-image {
+    height: 190px;
+  }
+
+  .product-info h3 {
+    font-size: 15px;
+    min-height: 38px;
+  }
+
+  .product-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .button-small {
+    width: 100%;
+  }
+
+  .story-section {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image {
+    padding: 25px 35px 0;
+
+    img {
+      height: 220px;
+    }
+  }
+
+  .story-copy {
+    padding: 20px 8% 45px;
+
+    h2 {
+      font-size: 37px;
+    }
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 20px;
+  }
+
+  .footer-brand,
+  .footer-signup {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    font-size: 8px;
+  }
+
+  .cart-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .simple-page {
+    padding: 60px 6%;
+
+    h1 {
+      font-size: 44px;
+    }
+  }
+
+  .cart-item {
+    grid-template-columns: 95px 1fr auto;
+    gap: 12px;
+
+    > img {
+      width: 95px;
+      height: 95px;
+    }
+  }
+
+  .cart-item-info h2 {
+    font-size: 15px;
+  }
+
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-panel {
+    padding: 55px 7%;
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .auth-art {
+    display: none;
+  }
+}
+
+
+@media (max-width: 380px) {
+  .cart-count {
+    width: 17px;
+    height: 17px;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .product-image {
+    height: 160px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

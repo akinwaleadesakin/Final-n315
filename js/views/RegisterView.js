@@ -1,0 +1,7 @@
+export default class RegisterView {
+  render() {
+    return `<section class="auth-page"><div class="auth-panel"><p class="eyebrow">JOIN KEURIG</p><h1>Let's get <em>brewing.</em></h1><p class="auth-intro">Create an account to get started.</p>
+      <form id="register-form" class="auth-form"><div class="form-row"><label>First name<input type="text" name="firstName" placeholder="First name" required autocomplete="given-name"></label><label>Last name<input type="text" name="lastName" placeholder="Last name" required autocomplete="family-name"></label></div><label>Email address<input type="email" name="email" placeholder="you@example.com" required autocomplete="email"></label><label>Password<input type="password" name="password" placeholder="At least 6 characters" minlength="6" required autocomplete="new-password"></label><p class="form-message" id="form-message" role="alert"></p><button class="button button-dark full-width" type="submit">CREATE ACCOUNT <span>→</span></button></form>
+      <p class="auth-switch">Already have an account? <a href="#login">Sign in</a></p><p class="firebase-note" id="firebase-note"></p></div><div class="auth-art"><img src="images/coffee-lifestyle.svg" alt="Coffee cup illustration"><p>YOUR NEXT FAVORITE<br><em>RITUAL STARTS HERE.</em></p></div></section>`;
+  }
+}
